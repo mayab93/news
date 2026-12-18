@@ -3,106 +3,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ISFE represents Europe's video games industry, supporting a thriving, creative and responsible games ecosystem.">
-<title>ISFE — Europe's Video Games Industry</title>
+<meta name="theme-color" content="#090b12">
+<title>MovieZone — Discover Movies</title>
 <style>
-:root{--navy:#102b55;--blue:#1265a8;--sky:#eaf4fb;--yellow:#f6c944;--ink:#26364a;--muted:#637386;--line:#dce5ed;--white:#fff;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-.topline{height:5px;background:linear-gradient(90deg,var(--yellow) 0 18%,var(--blue) 18% 100%)}
-header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(16,43,85,.1)}.head{height:88px;display:flex;align-items:center;justify-content:space-between;gap:28px}
-.brand{display:flex;align-items:center;gap:13px;min-width:235px}.mark{width:55px;height:55px;background:var(--blue);color:#fff;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;align-items:center;justify-items:center;font-weight:800;font-size:20px;line-height:1;position:relative;letter-spacing:-1px}.mark:before{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:var(--yellow);top:6px;left:10px}.mark span:first-child{grid-column:1/3;align-self:end;margin-bottom:-1px}.brand small{display:block;color:var(--navy);font-weight:800;letter-spacing:1.25px;line-height:1.25;font-size:11px;max-width:180px}
-nav{display:flex;align-items:center;gap:27px}nav a{font-size:13px;font-weight:700;color:var(--navy);transition:.2s}nav a:hover{color:var(--blue)}.nav-cta{background:var(--navy);color:#fff;padding:11px 17px;border-radius:2px}.nav-cta:hover{background:var(--blue);color:#fff}.menu{display:none;background:none;border:0;font-size:26px;color:var(--navy);cursor:pointer}
-.hero{background:linear-gradient(110deg,rgba(10,35,70,.94),rgba(14,75,126,.82)),radial-gradient(circle at 80% 30%,#438dbb,#102b55);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;right:-100px;top:-170px;width:650px;height:650px;border:1px solid rgba(255,255,255,.15);border-radius:50%;box-shadow:0 0 0 65px rgba(255,255,255,.035),0 0 0 130px rgba(255,255,255,.025)}.hero-inner{min-height:480px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:68px 0;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:800;color:var(--yellow)}h1{font-size:clamp(38px,5vw,62px);line-height:1.06;letter-spacing:-1.8px;margin:16px 0 22px;max-width:650px}.hero p{font-size:17px;color:#e4edf5;max-width:570px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 21px;font-size:13px;font-weight:800;border:1px solid transparent;transition:.2s}.btn-yellow{background:var(--yellow);color:var(--navy)}.btn-yellow:hover{background:#ffda68}.btn-outline{border-color:rgba(255,255,255,.65);color:#fff}.btn-outline:hover{background:#fff;color:var(--navy)}
-.hero-art{height:315px;position:relative;display:flex;align-items:center;justify-content:center}.orbit{width:280px;height:280px;border:1px solid rgba(255,255,255,.35);border-radius:50%;position:absolute}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.2);border-radius:50%;inset:28px}.orbit:after{inset:62px}.art-card{position:absolute;width:190px;height:215px;background:linear-gradient(145deg,#f6cf51,#e99d36);transform:rotate(-8deg);box-shadow:20px 22px 0 rgba(0,0,0,.12);display:flex;align-items:center;justify-content:center;color:var(--navy);font-size:72px;font-weight:900}.art-card:after{content:"PLAY";position:absolute;bottom:22px;font-size:13px;letter-spacing:5px}.art-dot{position:absolute;width:56px;height:56px;border-radius:50%;background:#fff;right:15%;top:12%;box-shadow:0 0 0 12px rgba(255,255,255,.12)}.art-square{position:absolute;width:46px;height:46px;background:#3da2cf;left:8%;bottom:13%;transform:rotate(22deg)}
-.trust{background:#f5f8fb;border-bottom:1px solid var(--line)}.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;padding:24px 0}.trust-item{display:flex;gap:13px;align-items:center}.trust-icon{width:38px;height:38px;background:#e2eff8;color:var(--blue);display:grid;place-items:center;font-size:18px;border-radius:50%;flex:none}.trust-item strong{display:block;color:var(--navy);font-size:13px}.trust-item span{display:block;color:var(--muted);font-size:11px}
-section{padding:82px 0}.section-head{max-width:700px;margin-bottom:38px}.kicker{font-size:11px;letter-spacing:2px;color:var(--blue);font-weight:800;text-transform:uppercase}.section-head h2{font-size:clamp(29px,3.5vw,42px);line-height:1.15;color:var(--navy);letter-spacing:-1px;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0;font-size:16px}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.about-visual{min-height:330px;background:linear-gradient(135deg,#eaf4fb,#d6e8f5);position:relative;overflow:hidden;padding:35px;display:flex;align-items:flex-end}.about-visual:before{content:"";position:absolute;width:290px;height:290px;border-radius:50%;background:#c4dfef;right:-30px;top:-50px}.about-visual:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#f6cb4a;right:70px;top:55px;opacity:.9}.visual-label{position:relative;z-index:1;background:var(--navy);color:#fff;padding:20px 24px;max-width:250px}.visual-label strong{font-size:24px;display:block;line-height:1.15}.visual-label span{font-size:11px;color:#c8d9e8;letter-spacing:1px;text-transform:uppercase}.about-copy h2{font-size:36px;line-height:1.15;color:var(--navy);margin:9px 0 18px}.about-copy p{color:var(--muted);font-size:15px}.text-link{display:inline-flex;gap:10px;align-items:center;color:var(--blue);font-weight:800;font-size:13px;margin-top:12px}.text-link:hover{gap:15px}
-.focus{background:#f5f8fb}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);padding:29px 27px;min-height:235px;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(16,43,85,.08);border-color:#c4d8e8}.card-icon{width:48px;height:48px;background:var(--sky);display:grid;place-items:center;color:var(--blue);font-size:23px;margin-bottom:22px}.card h3{font-size:19px;color:var(--navy);margin:0 0 10px}.card p{font-size:13px;color:var(--muted);margin:0 0 15px}
-.stats{background:var(--navy);color:#fff}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{border-left:2px solid var(--yellow);padding:5px 0 5px 20px}.stat strong{display:block;font-size:38px;line-height:1.1;color:var(--yellow);letter-spacing:-1px}.stat span{display:block;color:#d2deea;font-size:12px;margin-top:8px}
-.news-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}.news-main{background:var(--sky);padding:34px;min-height:280px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}.news-main:before{content:"";position:absolute;width:270px;height:270px;border:34px solid rgba(18,101,168,.12);border-radius:50%;right:-45px;top:-80px}.news-main>*{position:relative}.tag{font-size:10px;font-weight:800;letter-spacing:1.5px;color:var(--blue);text-transform:uppercase}.news-main h3{font-size:27px;line-height:1.2;color:var(--navy);max-width:470px;margin:12px 0}.news-main p{font-size:13px;color:var(--muted);max-width:480px}.news-side{display:grid;gap:15px}.news-small{border:1px solid var(--line);padding:23px}.news-small h3{color:var(--navy);font-size:17px;margin:8px 0}.news-small p{font-size:12px;color:var(--muted);margin:0}
-.callout{background:#edf5fa;padding:55px 0}.callout-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.callout h2{color:var(--navy);font-size:30px;line-height:1.2;margin:0 0 8px}.callout p{color:var(--muted);margin:0;font-size:14px}
-footer{background:#0b2142;color:#fff;padding:55px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:35px;padding-bottom:40px}.footer-brand .brand small{color:#fff}.footer-brand p{color:#b7c6d7;font-size:12px;max-width:290px;margin-top:20px}.footer-col h4{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--yellow);margin:0 0 15px}.footer-col a{display:block;color:#d2deea;font-size:12px;margin:9px 0}.footer-col a:hover{color:var(--yellow)}.copyright{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;gap:15px;color:#9eb0c5;font-size:11px}
-@media(max-width:900px){nav{gap:14px}nav a{font-size:12px}.hero-inner{gap:20px}.about-grid{gap:35px}.footer-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.wrap{width:min(var(--max),calc(100% - 32px))}.head{height:74px}.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:74px;background:#fff;padding:15px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 12px 20px rgba(0,0,0,.06);flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid #eef2f5}.nav-cta{margin-top:10px;text-align:center}.hero-inner{grid-template-columns:1fr;padding:58px 0 35px}.hero-art{height:220px}.orbit{width:210px;height:210px}.art-card{width:140px;height:160px;font-size:55px}.trust-inner{grid-template-columns:1fr;gap:17px;padding:20px 0}section{padding:60px 0}.about-grid,.news-grid{grid-template-columns:1fr}.about-visual{min-height:260px}.cards{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr 1fr;row-gap:28px}.callout-inner{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr;gap:28px}.copyright{flex-direction:column}}
-@media(max-width:420px){.brand{min-width:0}.brand small{font-size:9px;max-width:145px}.mark{width:48px;height:48px;font-size:17px}.stats-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr}}
+:root{--bg:#090b12;--panel:#121622;--muted:#9ba3b7;--text:#f5f6fb;--gold:#e6b85c;--line:#252b3b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input{font:inherit}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid var(--line);background:#090b12ee;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.logo{font-size:24px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--gold)}nav{display:flex;gap:24px}nav a{color:#c4cada;text-decoration:none;font-size:14px}.tools{display:flex;gap:10px;align-items:center}.search{width:min(260px,30vw);background:#171c29;border:1px solid var(--line);border-radius:24px;color:white;padding:11px 15px;outline:none}
+.hero{min-height:440px;padding:70px 7vw 55px;display:flex;align-items:end;background:linear-gradient(90deg,#090b12 4%,#090b12e8 42%,#090b1260 100%),linear-gradient(0deg,#090b12 0%,transparent 55%),url('https://image.tmdb.org/t/p/original/8b8R8l4ji5z4O0bW2y5p2p5p2p5.jpg') center/cover}
+.hero-inner{max-width:650px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,70px);line-height:.98;margin:14px 0}.hero p{color:#c2c8d5;line-height:1.7;max-width:560px}.btn{border:0;border-radius:7px;padding:12px 19px;background:var(--gold);color:#15120b;font-weight:800;cursor:pointer}.btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff35;margin-left:8px}
+main{padding:25px 5vw 70px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:30px 0 17px}.section-head h2{font-size:22px;margin:0}.section-head small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.movie{cursor:pointer;min-width:0}.poster{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:9px;background:#202637;display:block;transition:.2s}.movie:hover .poster{transform:translateY(-5px);box-shadow:0 12px 30px #0008}.movie h3{font-size:14px;line-height:1.35;margin:10px 0 5px}.meta{font-size:12px;color:var(--muted);display:flex;justify-content:space-between}.rating{color:var(--gold)}.notice{color:var(--muted);font-size:13px;line-height:1.6;margin:12px 0}.api-panel{margin:30px 0;background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:12px}.api-row{display:flex;gap:10px;margin-top:12px}.api-row input{flex:1;min-width:0;background:#090d17;border:1px solid var(--line);color:white;border-radius:7px;padding:12px}.status{font-size:12px;color:var(--muted);margin-top:9px}.empty{color:var(--muted);padding:25px 0}.modal{position:fixed;inset:0;background:#000c;display:none;place-items:center;padding:20px;z-index:10}.modal.open{display:grid}.dialog{max-width:760px;width:100%;background:#141a27;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:220px 1fr;max-height:90vh}.dialog img{width:100%;height:100%;object-fit:cover}.dialog-content{padding:25px;overflow:auto}.dialog h2{margin-top:0}.close{float:right;background:#ffffff18;border:0;color:white;padding:7px 11px;border-radius:6px;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:25px 5vw;color:var(--muted);font-size:12px}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:650px){header{padding:0 4vw;height:62px}nav{display:none}.search{width:42vw}.hero{min-height:390px;padding:45px 6vw}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}main{padding:15px 4vw 50px}.dialog{grid-template-columns:110px 1fr}.dialog-content{padding:15px}.api-row{flex-direction:column}}
 </style>
 </head>
 <body>
-<div class="topline"></div>
 <header>
-  <div class="wrap head">
-    <a class="brand" href="#home" aria-label="ISFE home">
-      <div class="mark"><span>iS</span><span>F</span><span>E</span></div>
-      <small>EUROPE'S VIDEO GAMES INDUSTRY</small>
-    </a>
-    <button class="menu" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
-    <nav id="mainNav">
-      <a href="#about">About ISFE</a><a href="#priorities">Our priorities</a><a href="#industry">The industry</a><a href="#news">News & insights</a><a class="nav-cta" href="#contact">Contact us</a>
-    </nav>
-  </div>
+  <div class="logo">MOVIE<span>ZONE</span></div>
+  <nav><a href="#featured">Featured</a><a href="#popular">Popular</a><a href="#upcoming">Upcoming</a></nav>
+  <div class="tools"><input class="search" id="search" placeholder="Search movies..." aria-label="Search movies"></div>
 </header>
-<main id="home">
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div>
-        <div class="eyebrow">Interactive Software Federation of Europe</div>
-        <h1>Europe's video games industry.</h1>
-        <p>Championing a thriving, creative and responsible video games ecosystem across Europe — where players, innovation and opportunity are at the heart of the story.</p>
-        <div class="actions"><a class="btn btn-yellow" href="#about">Discover ISFE&nbsp; →</a><a class="btn btn-outline" href="#priorities">What we do</a></div>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="art-card">ISFE</div><div class="art-dot"></div><div class="art-square"></div></div>
-    </div>
-  </section>
-  <div class="trust"><div class="wrap trust-inner">
-    <div class="trust-item"><div class="trust-icon">◎</div><div><strong>A united European voice</strong><span>Connecting the video games ecosystem</span></div></div>
-    <div class="trust-item"><div class="trust-icon">✦</div><div><strong>Creativity & innovation</strong><span>Supporting skills, growth and investment</span></div></div>
-    <div class="trust-item"><div class="trust-icon">♡</div><div><strong>Players at the heart</strong><span>Promoting a responsible games environment</span></div></div>
-  </div></div>
-  <section id="about"><div class="wrap about-grid">
-    <div class="about-visual"><div class="visual-label"><strong>Play is more than a game.</strong><span>Culture · Creativity · Connection</span></div></div>
-    <div class="about-copy"><div class="kicker">Who we are</div><h2>Representing the people and businesses behind Europe's games.</h2>
-      <p>ISFE — the Interactive Software Federation of Europe — represents the video games industry in Europe. We bring together national trade associations and leading companies to help ensure the value of games is understood by policymakers, partners and the public.</p>
-      <p>Our work supports a strong, innovative and responsible ecosystem, helping the sector contribute to Europe's creative and digital future.</p>
-      <a class="text-link" href="#contact">Learn more about our work <span>→</span></a>
-    </div>
-  </div></section>
-  <section class="focus" id="priorities"><div class="wrap">
-    <div class="section-head"><div class="kicker">What matters to us</div><h2>Building a stronger games ecosystem</h2><p>We work with our members and stakeholders on the issues shaping the future of interactive entertainment in Europe.</p></div>
-    <div class="cards">
-      <article class="card"><div class="card-icon">⚖</div><h3>Policy & advocacy</h3><p>Engaging with European decision-makers to help shape a balanced policy environment for games and digital creativity.</p><a class="text-link" href="#contact">Explore our work →</a></article>
-      <article class="card"><div class="card-icon">▥</div><h3>Research & insights</h3><p>Sharing evidence and knowledge about the economic, cultural and social contribution of Europe's video games sector.</p><a class="text-link" href="#industry">Discover the industry →</a></article>
-      <article class="card"><div class="card-icon">♡</div><h3>Player protection</h3><p>Supporting responsible practices and initiatives that help players and families enjoy games with confidence.</p><a class="text-link" href="#contact">Find out more →</a></article>
-    </div>
-  </div></section>
-  <section class="stats" id="industry"><div class="wrap">
-    <div class="section-head"><div class="kicker" style="color:#f6c944">A creative powerhouse</div><h2 style="color:#fff">An industry with a big impact.</h2><p style="color:#c5d4e3">Video games are a major part of Europe's creative and digital landscape. Explore the sector's reach and contribution.</p></div>
-    <div class="stats-grid"><div class="stat"><strong>€</strong><span>Economic value across European markets</span></div><div class="stat"><strong>250m+</strong><span>Players across Europe — historical industry estimate</span></div><div class="stat"><strong>18+</strong><span>National markets represented in ISFE membership (historical)</span></div><div class="stat"><strong>1998</strong><span>Year ISFE was established</span></div></div>
-  </div></section>
-  <section id="news"><div class="wrap">
-    <div class="section-head"><div class="kicker">Latest thinking</div><h2>News, research & perspectives</h2><p>Ideas and information from across Europe's video games ecosystem.</p></div>
-    <div class="news-grid">
-      <article class="news-main"><span class="tag">Industry insights</span><h3>Understanding the value of video games in Europe's digital future</h3><p>Explore the role of games in creativity, skills, innovation and Europe's cultural landscape.</p><a class="text-link" href="#contact">Explore insights →</a></article>
-      <div class="news-side">
-        <article class="news-small"><span class="tag">Policy & advocacy</span><h3>Working together for a thriving European games ecosystem</h3><p>How collaboration helps the industry speak with a clear, informed voice.</p></article>
-        <article class="news-small"><span class="tag">Players</span><h3>Supporting positive play experiences for everyone</h3><p>Promoting awareness, responsibility and confidence for players and families.</p></article>
-      </div>
-    </div>
-  </div></section>
-  <div class="callout" id="contact"><div class="wrap callout-inner"><div><h2>Let's shape the future of games in Europe.</h2><p>Connect with ISFE to learn more about our work and the European video games industry.</p></div><a class="btn" style="background:#102b55;color:#fff" href="mailto:info@isfe.eu">Get in touch&nbsp; →</a></div></div>
+<section class="hero" id="featured">
+ <div class="hero-inner">
+  <div class="eyebrow">Your movie universe</div>
+  <h1>Stories worth<br>watching.</h1>
+  <p>Explore upcoming releases, popular films and movie details in one place. Your two featured titles are always kept at the top.</p>
+  <button class="btn" onclick="document.getElementById('featuredMovies').scrollIntoView({behavior:'smooth'})">Explore Movies</button>
+  <button class="btn secondary" onclick="document.getElementById('apiKey').focus()">Connect TMDB</button>
+ </div>
+</section>
+<main>
+ <section class="api-panel">
+  <strong>deb9a5aed155b37a17ba2a8a0007e4f1</strong>
+  <div class="notice">Paste your TMDB API Read Access Token (Bearer token) or v3 API key below. It is saved only in this browser. For a public website, use a backend proxy so visitors cannot view your key.</div>
+  <div class="api-row"><input id="apiKey" type="password" placeholder="Paste TMDB API key / read access token"><button class="btn" id="connect">Connect & Update</button></div>
+  <div class="status" id="status">Not connected. Add your key to load live movie information.</div>
+ </section>
+ <div class="section-head"><h2>Featured Movies</h2><small>Always shown first</small></div>
+ <div class="grid" id="featuredMovies"></div>
+ <section id="popular"><div class="section-head"><h2>Popular Movies</h2><small>Updated from TMDB</small></div><div class="grid" id="popularMovies"><div class="empty">Connect your TMDB key to load movies.</div></div></section>
+ <section id="upcoming"><div class="section-head"><h2>Upcoming Movies</h2><small>Release calendar</small></div><div class="grid" id="upcomingMovies"><div class="empty">Connect your TMDB key to load movies.</div></div></section>
+ <section><div class="section-head"><h2>Search Results</h2></div><div class="grid" id="searchResults"><div class="empty">Search for a movie using the box above.</div></div></section>
 </main>
-<footer><div class="wrap">
-  <div class="footer-grid">
-    <div class="footer-brand"><a class="brand" href="#home"><div class="mark"><span>iS</span><span>F</span><span>E</span></div><small>EUROPE'S VIDEO GAMES INDUSTRY</small></a><p>Representing Europe's video games industry and supporting a thriving, creative and responsible games ecosystem.</p></div>
-    <div class="footer-col"><h4>Explore</h4><a href="#about">About ISFE</a><a href="#priorities">Our priorities</a><a href="#industry">The industry</a><a href="#news">News & insights</a></div>
-    <div class="footer-col"><h4>Our work</h4><a href="#priorities">Policy & advocacy</a><a href="#priorities">Research & insights</a><a href="#priorities">Player protection</a></div>
-    <div class="footer-col"><h4>Contact</h4><a href="mailto:info@isfe.eu">info@isfe.eu</a><a href="#contact">Brussels, Belgium</a><a href="https://www.videogameseurope.eu/" target="_blank" rel="noopener">Video Games Europe ↗</a></div>
-  </div>
-  <div class="copyright"><span>© <span id="year"></span> ISFE concept website. Demo template.</span><span>Privacy policy&nbsp;&nbsp; · &nbsp;&nbsp;Cookies</span></div>
-</div></footer>
+<footer>MovieZone is an independent movie discovery demo. Movie data and images are provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. This site does not host or stream movies.</footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><img id="modalPoster" alt=""><div class="dialog-content"><button class="close" onclick="closeModal()">Close</button><div class="eyebrow">Movie details</div><h2 id="modalTitle"></h2><div class="meta" id="modalMeta"></div><p id="modalOverview"></p><p class="notice" id="modalExtra"></p></div></div></div>
 <script>
-function toggleMenu(){const n=document.getElementById('mainNav');const b=document.querySelector('.menu');n.classList.toggle('open');b.setAttribute('aria-expanded',n.classList.contains('open'))}
-document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('mainNav').classList.remove('open');document.querySelector('.menu').setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();
+const API='https://api.themoviedb.org/3', IMG='https://image.tmdb.org/t/p/w500', BACKDROP='https://image.tmdb.org/t/p/original';
+const pinnedTitles=['Avengers: Doomsday','Dune: Part Three'];
+let credential='', tokenMode=false, allMovies=[];
+const $=id=>document.getElementById(id);
+function setStatus(s){$('status').textContent=s}
+function headers(){return tokenMode?{Authorization:'Bearer '+credential,'Content-Type':'application/json;charset=utf-8'}:{}}
+function endpoint(path){return API+path+(path.includes('?')?'&':'?')+(tokenMode?'':'api_key='+encodeURIComponent(credential))}
+async function get(path){const r=await fetch(endpoint(path),{headers:headers()});if(!r.ok)throw new Error('TMDB request failed ('+r.status+'). Check your key and try again.');return r.json()}
+function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function poster(m){return m.poster_path?IMG+m.poster_path:'https://placehold.co/500x750/171c29/e6b85c?text=No+Poster'}
+function card(m){return `<article class="movie" onclick="showDetails(${Number(m.id)})"><img class="poster" loading="lazy" src="${poster(m)}" alt="${safe(m.title||m.name)}"><h3>${safe(m.title||m.name||'Untitled')}</h3><div class="meta"><span>${(m.release_date||'').slice(0,4)||'TBA'}</span><span class="rating">★ ${Number(m.vote_average||0).toFixed(1)}</span></div></article>`}
+function render(target,items){$(target).innerHTML=items.length?items.map(card).join(''):'<div class="empty">No movies found.</div>'}
+function fallbackPinned(){const items=[{id:0,title:pinnedTitles[0],release_date:'2026-12-18',overview:'Featured movie. Connect TMDB to load the latest official movie information.',vote_average:0},{id:0,title:pinnedTitles[1],release_date:'2026-12-18',overview:'Featured movie. Connect TMDB to load the latest official movie information.',vote_average:0}];$('featuredMovies').innerHTML=items.map(m=>`<article class="movie"><div class="poster" style="display:grid;place-items:center;color:#e6b85c;text-align:center;padding:10px">TMDB poster loads when connected</div><h3>${safe(m.title)}</h3><div class="meta"><span>2026</span><span class="rating">Featured</span></div></article>`).join('')}
+async function loadAll(){
+ credential=$('apiKey').value.trim(); if(!credential){setStatus('Please paste your TMDB key first.');return}
+ tokenMode=credential.length>80;setStatus('Connecting to TMDB…');
+ try{
+  localStorage.setItem('moviezone_tmdb_key',credential);
+  const pinned=await Promise.all(pinnedTitles.map(async title=>{const d=await get('/search/movie?query='+encodeURIComponent(title)+'&include_adult=false&language=en-US&page=1');return d.results?.[0]}));
+  const featured=pinned.filter(Boolean);render('featuredMovies',featured);
+  const [popular,upcoming]=await Promise.all([get('/movie/popular?language=en-US&page=1'),get('/movie/upcoming?language=en-US&page=1')]);
+  const ids=new Set(featured.map(m=>m.id));render('popularMovies',popular.results.filter(m=>!ids.has(m.id)).slice(0,18));render('upcomingMovies',upcoming.results.filter(m=>!ids.has(m.id)).slice(0,18));
+  allMovies=[...featured,...popular.results,...upcoming.results];setStatus('Connected. Movie information updated from TMDB.');
+ }catch(e){setStatus(e.message+' If you pasted a v3 key, it should be the API Key (v3 auth); long Read Access Tokens use Bearer authentication.');}
+}
+async function showDetails(id){if(!id)return;try{const m=await get('/movie/'+id+'?language=en-US');$('modalPoster').src=poster(m);$('modalTitle').textContent=m.title;$('modalMeta').textContent=(m.release_date||'Release date TBA')+'  •  ★ '+Number(m.vote_average||0).toFixed(1);$('modalOverview').textContent=m.overview||'No overview available.';$('modalExtra').textContent='Runtime: '+(m.runtime?m.runtime+' minutes':'Not available')+'  |  Status: '+(m.status||'Not available');$('modal').classList.add('open')}catch(e){setStatus(e.message)}}
+function closeModal(){$('modal').classList.remove('open')}
+let timer; $('search').addEventListener('input',e=>{clearTimeout(timer);const q=e.target.value.trim();if(!q){$('searchResults').innerHTML='<div class="empty">Search for a movie using the box above.</div>';return}timer=setTimeout(async()=>{if(!credential){$('searchResults').innerHTML='<div class="empty">Connect your TMDB key to search.</div>';return}try{const d=await get('/search/movie?query='+encodeURIComponent(q)+'&include_adult=false&language=en-US&page=1');render('searchResults',d.results.slice(0,18))}catch(err){setStatus(err.message)}},400)});
+$('connect').addEventListener('click',loadAll);
+try{const saved=localStorage.getItem('moviezone_tmdb_key');if(saved)$('apiKey').value=saved}catch(e){}
+fallbackPinned();
 </script>
 </body>
 </html>
