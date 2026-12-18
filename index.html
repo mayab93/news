@@ -7,14 +7,14 @@
 <title>MovieZone — Discover Movies</title>
 <style>
 :root{--bg:#090b12;--panel:#121622;--muted:#9ba3b7;--text:#f5f6fb;--gold:#e6b85c;--line:#252b3b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input{font:inherit}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}button,input{font:inherit}
 header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid var(--line);background:#090b12ee;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
-.logo{font-size:24px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--gold)}nav{display:flex;gap:24px}nav a{color:#c4cada;text-decoration:none;font-size:14px}.tools{display:flex;gap:10px;align-items:center}.search{width:min(260px,30vw);background:#171c29;border:1px solid var(--line);border-radius:24px;color:white;padding:11px 15px;outline:none}
-.hero{min-height:440px;padding:70px 7vw 55px;display:flex;align-items:end;background:linear-gradient(90deg,#090b12 4%,#090b12e8 42%,#090b1260 100%),linear-gradient(0deg,#090b12 0%,transparent 55%),url('https://image.tmdb.org/t/p/original/8b8R8l4ji5z4O0bW2y5p2p5p2p5.jpg') center/cover}
-.hero-inner{max-width:650px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,70px);line-height:.98;margin:14px 0}.hero p{color:#c2c8d5;line-height:1.7;max-width:560px}.btn{border:0;border-radius:7px;padding:12px 19px;background:var(--gold);color:#15120b;font-weight:800;cursor:pointer}.btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff35;margin-left:8px}
-main{padding:25px 5vw 70px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:30px 0 17px}.section-head h2{font-size:22px;margin:0}.section-head small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.movie{cursor:pointer;min-width:0}.poster{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:9px;background:#202637;display:block;transition:.2s}.movie:hover .poster{transform:translateY(-5px);box-shadow:0 12px 30px #0008}.movie h3{font-size:14px;line-height:1.35;margin:10px 0 5px}.meta{font-size:12px;color:var(--muted);display:flex;justify-content:space-between}.rating{color:var(--gold)}.notice{color:var(--muted);font-size:13px;line-height:1.6;margin:12px 0}.api-panel{margin:30px 0;background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:12px}.api-row{display:flex;gap:10px;margin-top:12px}.api-row input{flex:1;min-width:0;background:#090d17;border:1px solid var(--line);color:white;border-radius:7px;padding:12px}.status{font-size:12px;color:var(--muted);margin-top:9px}.empty{color:var(--muted);padding:25px 0}.modal{position:fixed;inset:0;background:#000c;display:none;place-items:center;padding:20px;z-index:10}.modal.open{display:grid}.dialog{max-width:760px;width:100%;background:#141a27;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:220px 1fr;max-height:90vh}.dialog img{width:100%;height:100%;object-fit:cover}.dialog-content{padding:25px;overflow:auto}.dialog h2{margin-top:0}.close{float:right;background:#ffffff18;border:0;color:white;padding:7px 11px;border-radius:6px;cursor:pointer}
+.logo{font-size:24px;font-weight:900;letter-spacing:-1px;white-space:nowrap}.logo span{color:var(--gold)}nav{display:flex;gap:24px}nav a{color:#c4cada;text-decoration:none;font-size:14px}.tools{display:flex;gap:10px;align-items:center}.search{width:min(260px,30vw);background:#171c29;border:1px solid var(--line);border-radius:24px;color:white;padding:11px 15px;outline:none}
+.hero{min-height:470px;padding:70px 7vw 55px;display:flex;align-items:end;background-color:#090b12;background-image:linear-gradient(90deg,#090b12 4%,#090b12e8 42%,#090b1260 100%),linear-gradient(0deg,#090b12 0%,transparent 65%);background-position:center;background-size:cover;transition:background-image .2s}.hero-inner{max-width:650px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,70px);line-height:.98;margin:14px 0}.hero p{color:#c2c8d5;line-height:1.7;max-width:560px}.btn{border:0;border-radius:7px;padding:12px 19px;background:var(--gold);color:#15120b;font-weight:800;cursor:pointer}.btn.secondary{background:#ffffff18;color:white;border:1px solid #ffffff35;margin-left:8px}
+main{padding:25px 5vw 70px}.section-head{display:flex;align-items:center;justify-content:space-between;margin:30px 0 17px}.section-head h2{font-size:22px;margin:0}.section-head small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.movie{cursor:pointer;min-width:0}.poster{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:9px;background:#202637;display:block;transition:.2s}.movie:hover .poster{transform:translateY(-5px);box-shadow:0 12px 30px #0008}.movie h3{font-size:14px;line-height:1.35;margin:10px 0 5px}.meta{font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}.rating{color:var(--gold)}.notice{color:var(--muted);font-size:13px;line-height:1.6;margin:12px 0}.api-panel{margin:30px 0;background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:12px}.api-row{display:flex;gap:10px;margin-top:12px}.api-row input{flex:1;min-width:0;background:#090d17;border:1px solid var(--line);color:white;border-radius:7px;padding:12px}.status{font-size:12px;color:var(--muted);margin-top:9px}.empty{color:var(--muted);padding:25px 0;grid-column:1/-1}
+.modal{position:fixed;inset:0;background:#000d;display:none;place-items:center;padding:20px;z-index:10}.modal.open{display:grid}.dialog{max-width:900px;width:100%;background:#141a27;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:230px 1fr;max-height:92vh}.dialog-poster{width:100%;height:100%;min-height:330px;object-fit:cover;background:#202637}.dialog-content{padding:25px;overflow:auto}.dialog h2{margin:12px 0}.close{float:right;background:#ffffff18;border:0;color:white;padding:7px 11px;border-radius:6px;cursor:pointer}.trailer-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#080a10;border-radius:9px;overflow:hidden;margin-top:16px}.trailer-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.trailer-empty{color:var(--muted);padding:14px;background:#0b0f19;border-radius:8px;margin-top:15px}
 footer{border-top:1px solid var(--line);padding:25px 5vw;color:var(--muted);font-size:12px}
-@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:650px){header{padding:0 4vw;height:62px}nav{display:none}.search{width:42vw}.hero{min-height:390px;padding:45px 6vw}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}main{padding:15px 4vw 50px}.dialog{grid-template-columns:110px 1fr}.dialog-content{padding:15px}.api-row{flex-direction:column}}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:650px){header{padding:0 4vw;height:62px}.logo{font-size:20px}nav{display:none}.search{width:42vw}.hero{min-height:390px;padding:45px 6vw}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}main{padding:15px 4vw 50px}.dialog{grid-template-columns:95px 1fr}.dialog-poster{min-height:180px}.dialog-content{padding:15px}.api-row{flex-direction:column}.btn.secondary{margin:8px 0 0 0}}
 </style>
 </head>
 <body>
@@ -27,7 +27,7 @@ footer{border-top:1px solid var(--line);padding:25px 5vw;color:var(--muted);font
  <div class="hero-inner">
   <div class="eyebrow">Your movie universe</div>
   <h1>Stories worth<br>watching.</h1>
-  <p>Explore upcoming releases, popular films and movie details in one place. Your two featured titles are always kept at the top.</p>
+  <p>Explore upcoming releases, popular films and movie details in one place. Open any movie to view details and available trailers.</p>
   <button class="btn" onclick="document.getElementById('featuredMovies').scrollIntoView({behavior:'smooth'})">Explore Movies</button>
   <button class="btn secondary" onclick="document.getElementById('apiKey').focus()">Connect TMDB</button>
  </div>
@@ -35,50 +35,100 @@ footer{border-top:1px solid var(--line);padding:25px 5vw;color:var(--muted);font
 <main>
  <section class="api-panel">
   <strong>deb9a5aed155b37a17ba2a8a0007e4f1</strong>
-  <div class="notice">Paste your TMDB API Read Access Token (Bearer token) or v3 API key below. It is saved only in this browser. For a public website, use a backend proxy so visitors cannot view your key.</div>
-  <div class="api-row"><input id="apiKey" type="password" placeholder="Paste TMDB API key / read access token"><button class="btn" id="connect">Connect & Update</button></div>
-  <div class="status" id="status">Not connected. Add your key to load live movie information.</div>
+  <div class="notice">Paste your TMDB API Read Access Token (Bearer token) or v3 API key. The key is saved only in this browser. For a public website, use a backend proxy so visitors cannot view your key.</div>
+  <div class="api-row"><input id="apiKey" type="password" autocomplete="off" placeholder="Paste TMDB API key / read access token"><button class="btn" id="connect">Connect &amp; Update</button></div>
+  <div class="status" id="status">Not connected. Enter your TMDB key to load movie posters, backdrops and trailers.</div>
  </section>
  <div class="section-head"><h2>Featured Movies</h2><small>Always shown first</small></div>
- <div class="grid" id="featuredMovies"></div>
+ <div class="grid" id="featuredMovies"><div class="empty">Connect your TMDB key to load featured movies.</div></div>
  <section id="popular"><div class="section-head"><h2>Popular Movies</h2><small>Updated from TMDB</small></div><div class="grid" id="popularMovies"><div class="empty">Connect your TMDB key to load movies.</div></div></section>
  <section id="upcoming"><div class="section-head"><h2>Upcoming Movies</h2><small>Release calendar</small></div><div class="grid" id="upcomingMovies"><div class="empty">Connect your TMDB key to load movies.</div></div></section>
  <section><div class="section-head"><h2>Search Results</h2></div><div class="grid" id="searchResults"><div class="empty">Search for a movie using the box above.</div></div></section>
 </main>
 <footer>MovieZone is an independent movie discovery demo. Movie data and images are provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. This site does not host or stream movies.</footer>
-<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><img id="modalPoster" alt=""><div class="dialog-content"><button class="close" onclick="closeModal()">Close</button><div class="eyebrow">Movie details</div><h2 id="modalTitle"></h2><div class="meta" id="modalMeta"></div><p id="modalOverview"></p><p class="notice" id="modalExtra"></p></div></div></div>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="dialog"><img class="dialog-poster" id="modalPoster" alt="Movie poster"><div class="dialog-content"><button class="close" onclick="closeModal()">Close</button><div class="eyebrow">Movie details</div><h2 id="modalTitle"></h2><div class="meta" id="modalMeta"></div><p id="modalOverview"></p><p class="notice" id="modalExtra"></p><h3>Official Trailer</h3><div id="trailerArea" class="trailer-empty">Loading trailer information...</div></div></div></div>
 <script>
-const API='https://api.themoviedb.org/3', IMG='https://image.tmdb.org/t/p/w500', BACKDROP='https://image.tmdb.org/t/p/original';
+'use strict';
+const API='https://api.themoviedb.org/3';
+const IMG='https://image.tmdb.org/t/p/w500';
+const BACKDROP='https://image.tmdb.org/t/p/original';
 const pinnedTitles=['Avengers: Doomsday','Dune: Part Three'];
-let credential='', tokenMode=false, allMovies=[];
+let credential='',tokenMode=false,searchTimer=null;
 const $=id=>document.getElementById(id);
-function setStatus(s){$('status').textContent=s}
-function headers(){return tokenMode?{Authorization:'Bearer '+credential,'Content-Type':'application/json;charset=utf-8'}:{}}
-function endpoint(path){return API+path+(path.includes('?')?'&':'?')+(tokenMode?'':'api_key='+encodeURIComponent(credential))}
-async function get(path){const r=await fetch(endpoint(path),{headers:headers()});if(!r.ok)throw new Error('TMDB request failed ('+r.status+'). Check your key and try again.');return r.json()}
-function safe(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function poster(m){return m.poster_path?IMG+m.poster_path:'https://placehold.co/500x750/171c29/e6b85c?text=No+Poster'}
-function card(m){return `<article class="movie" onclick="showDetails(${Number(m.id)})"><img class="poster" loading="lazy" src="${poster(m)}" alt="${safe(m.title||m.name)}"><h3>${safe(m.title||m.name||'Untitled')}</h3><div class="meta"><span>${(m.release_date||'').slice(0,4)||'TBA'}</span><span class="rating">★ ${Number(m.vote_average||0).toFixed(1)}</span></div></article>`}
-function render(target,items){$(target).innerHTML=items.length?items.map(card).join(''):'<div class="empty">No movies found.</div>'}
-function fallbackPinned(){const items=[{id:0,title:pinnedTitles[0],release_date:'2026-12-18',overview:'Featured movie. Connect TMDB to load the latest official movie information.',vote_average:0},{id:0,title:pinnedTitles[1],release_date:'2026-12-18',overview:'Featured movie. Connect TMDB to load the latest official movie information.',vote_average:0}];$('featuredMovies').innerHTML=items.map(m=>`<article class="movie"><div class="poster" style="display:grid;place-items:center;color:#e6b85c;text-align:center;padding:10px">TMDB poster loads when connected</div><h3>${safe(m.title)}</h3><div class="meta"><span>2026</span><span class="rating">Featured</span></div></article>`).join('')}
-async function loadAll(){
- credential=$('apiKey').value.trim(); if(!credential){setStatus('Please paste your TMDB key first.');return}
- tokenMode=credential.length>80;setStatus('Connecting to TMDB…');
- try{
-  localStorage.setItem('moviezone_tmdb_key',credential);
-  const pinned=await Promise.all(pinnedTitles.map(async title=>{const d=await get('/search/movie?query='+encodeURIComponent(title)+'&include_adult=false&language=en-US&page=1');return d.results?.[0]}));
-  const featured=pinned.filter(Boolean);render('featuredMovies',featured);
-  const [popular,upcoming]=await Promise.all([get('/movie/popular?language=en-US&page=1'),get('/movie/upcoming?language=en-US&page=1')]);
-  const ids=new Set(featured.map(m=>m.id));render('popularMovies',popular.results.filter(m=>!ids.has(m.id)).slice(0,18));render('upcomingMovies',upcoming.results.filter(m=>!ids.has(m.id)).slice(0,18));
-  allMovies=[...featured,...popular.results,...upcoming.results];setStatus('Connected. Movie information updated from TMDB.');
- }catch(e){setStatus(e.message+' If you pasted a v3 key, it should be the API Key (v3 auth); long Read Access Tokens use Bearer authentication.');}
+function setStatus(message){$('status').textContent=message;}
+function getHeaders(){return tokenMode?{Authorization:'Bearer '+credential,Accept:'application/json'}:{Accept:'application/json'};}
+function makeUrl(path){return API+path+(path.includes('?')?'&':'?')+(tokenMode?'':'api_key='+encodeURIComponent(credential));}
+async function get(path){
+ const response=await fetch(makeUrl(path),{headers:getHeaders()});
+ let data={};try{data=await response.json();}catch(e){}
+ if(!response.ok){const message=data.status_message||response.statusText||'Request failed';throw new Error('TMDB error '+response.status+': '+message);}
+ return data;
 }
-async function showDetails(id){if(!id)return;try{const m=await get('/movie/'+id+'?language=en-US');$('modalPoster').src=poster(m);$('modalTitle').textContent=m.title;$('modalMeta').textContent=(m.release_date||'Release date TBA')+'  •  ★ '+Number(m.vote_average||0).toFixed(1);$('modalOverview').textContent=m.overview||'No overview available.';$('modalExtra').textContent='Runtime: '+(m.runtime?m.runtime+' minutes':'Not available')+'  |  Status: '+(m.status||'Not available');$('modal').classList.add('open')}catch(e){setStatus(e.message)}}
-function closeModal(){$('modal').classList.remove('open')}
-let timer; $('search').addEventListener('input',e=>{clearTimeout(timer);const q=e.target.value.trim();if(!q){$('searchResults').innerHTML='<div class="empty">Search for a movie using the box above.</div>';return}timer=setTimeout(async()=>{if(!credential){$('searchResults').innerHTML='<div class="empty">Connect your TMDB key to search.</div>';return}try{const d=await get('/search/movie?query='+encodeURIComponent(q)+'&include_adult=false&language=en-US&page=1');render('searchResults',d.results.slice(0,18))}catch(err){setStatus(err.message)}},400)});
+function safe(value=''){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function poster(movie){return movie.poster_path?IMG+movie.poster_path:'https://placehold.co/500x750/171c29/e6b85c?text=No+Poster';}
+function imageFallback(img){img.onerror=null;img.src='https://placehold.co/500x750/171c29/e6b85c?text=Image+Unavailable';}
+function card(movie){
+ const id=Number(movie.id)||0;
+ return `<article class="movie" onclick="showDetails(${id})"><img class="poster" loading="lazy" src="${poster(movie)}" onerror="imageFallback(this)" alt="${safe(movie.title||movie.name||'Movie poster')}"><h3>${safe(movie.title||movie.name||'Untitled')}</h3><div class="meta"><span>${safe((movie.release_date||'').slice(0,4)||'TBA')}</span><span class="rating">★ ${Number(movie.vote_average||0).toFixed(1)}</span></div></article>`;
+}
+function render(target,items){$(target).innerHTML=items&&items.length?items.map(card).join(''):'<div class="empty">No movies found.</div>';}
+function setHero(movie){if(movie&&movie.backdrop_path){$('featured').style.backgroundImage=`linear-gradient(90deg,#090b12 4%,#090b12e8 42%,#090b1260 100%),linear-gradient(0deg,#090b12 0%,transparent 65%),url("${BACKDROP+movie.backdrop_path}")`;}}
+async function loadAll(){
+ const entered=$('apiKey').value.trim();
+ if(!entered){setStatus('Please paste your TMDB API key or Read Access Token first.');return;}
+ credential=entered;tokenMode=credential.length>80;
+ $('connect').disabled=true;$('connect').textContent='Connecting...';setStatus('Checking your TMDB key...');
+ try{
+  // Validate credentials first so an invalid key gives a clear error.
+  const popular=await get('/movie/popular?language=en-US&page=1');
+  if(!popular.results)throw new Error('TMDB returned no movie results.');
+  try{localStorage.setItem('moviezone_tmdb_key',credential);}catch(e){setStatus('Connected, but this browser blocked local storage.');}
+  setStatus('Loading featured and upcoming movies...');
+  const pinnedResults=await Promise.all(pinnedTitles.map(async title=>{try{const data=await get('/search/movie?query='+encodeURIComponent(title)+'&include_adult=false&language=en-US&page=1');return data.results?.[0]||null;}catch(e){return null;}}));
+  const featured=pinnedResults.filter(Boolean);
+  render('featuredMovies',featured);
+  if(featured.length)setHero(featured[0]);
+  const upcoming=await get('/movie/upcoming?language=en-US&page=1');
+  const featuredIds=new Set(featured.map(movie=>movie.id));
+  render('popularMovies',(popular.results||[]).filter(movie=>!featuredIds.has(movie.id)).slice(0,18));
+  render('upcomingMovies',(upcoming.results||[]).filter(movie=>!featuredIds.has(movie.id)).slice(0,18));
+  if(!featured.length)render('featuredMovies',(popular.results||[]).slice(0,2));
+  setStatus('Connected successfully. Movie posters, backdrops and available trailers are ready.');
+ }catch(error){setStatus(error.message+' Check that the key is a valid TMDB v3 API key or Read Access Token.');}
+ finally{$('connect').disabled=false;$('connect').textContent='Connect & Update';}
+}
+async function showDetails(id){
+ if(!id)return;
+ $('modal').classList.add('open');$('modalTitle').textContent='Loading...';$('trailerArea').className='trailer-empty';$('trailerArea').textContent='Loading trailer information...';
+ try{
+  const [movie,videos]=await Promise.all([get('/movie/'+id+'?language=en-US'),get('/movie/'+id+'/videos?language=en-US')]);
+  $('modalPoster').src=poster(movie);$('modalPoster').onerror=()=>imageFallback($('modalPoster'));
+  $('modalTitle').textContent=movie.title||'Movie details';
+  $('modalMeta').textContent=(movie.release_date||'Release date TBA')+'  •  ★ '+Number(movie.vote_average||0).toFixed(1);
+  $('modalOverview').textContent=movie.overview||'No overview available.';
+  $('modalExtra').textContent='Runtime: '+(movie.runtime?movie.runtime+' minutes':'Not available')+'  |  Status: '+(movie.status||'Not available');
+  const list=(videos.results||[]).filter(v=>v.site==='YouTube'&&v.key);
+  const trailer=list.find(v=>v.type==='Trailer'&&v.official)||list.find(v=>v.type==='Trailer')||list.find(v=>v.type==='Teaser')||list[0];
+  if(trailer){
+   const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(trailer.key);frame.title=trailer.name||'Movie trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;
+   const wrap=document.createElement('div');wrap.className='trailer-wrap';wrap.appendChild(frame);$('trailerArea').className='';$('trailerArea').replaceChildren(wrap);
+  }else{$('trailerArea').className='trailer-empty';$('trailerArea').textContent='No YouTube trailer is currently listed for this movie on TMDB.';}
+ }catch(error){$('modalTitle').textContent='Unable to load movie details';$('trailerArea').textContent=error.message;setStatus(error.message);}
+}
+function closeModal(){$('modal').classList.remove('open');$('trailerArea').replaceChildren();}
+$('search').addEventListener('input',event=>{
+ clearTimeout(searchTimer);const query=event.target.value.trim();
+ if(!query){$('searchResults').innerHTML='<div class="empty">Search for a movie using the box above.</div>';return;}
+ searchTimer=setTimeout(async()=>{
+  if(!credential){$('searchResults').innerHTML='<div class="empty">Connect your TMDB key to search movies.</div>';return;}
+  try{const data=await get('/search/movie?query='+encodeURIComponent(query)+'&include_adult=false&language=en-US&page=1');render('searchResults',(data.results||[]).slice(0,18));}
+  catch(error){setStatus(error.message);}
+ },350);
+});
 $('connect').addEventListener('click',loadAll);
-try{const saved=localStorage.getItem('moviezone_tmdb_key');if(saved)$('apiKey').value=saved}catch(e){}
-fallbackPinned();
+$('apiKey').addEventListener('keydown',event=>{if(event.key==='Enter')loadAll();});
+try{const saved=localStorage.getItem('moviezone_tmdb_key');if(saved){$('apiKey').value=saved;credential=saved;tokenMode=saved.length>80;loadAll();}}catch(e){}
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeModal();});
 </script>
 </body>
 </html>
